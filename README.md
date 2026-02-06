@@ -1,4 +1,8 @@
-## Hi there 👋
+## 👋 Hello, I am Shashidhar
+
+This account is intended to be used only for work at [Spacey Science](https://www.spaceyscience.com/) ([@spaceymission](https://github.com/spaceymission)).
+
+You can see my personal purpose account here: [@shashi997](https://github.com/shashi997)
 
 <!--
 **shashidhar997/Shashidhar997** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
